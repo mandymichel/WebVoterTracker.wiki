@@ -1,3 +1,3 @@
-Welcome to the WebVoterTracker wiki!
+Welcome to the WebVoterTracker wiki. Here is a screenshot and a video of the website:
 
-[Imgur](https://i.imgur.com/KixMiyX.png)(https://www.youtube.com/embed/hpGyZS12kmg" frameborder="0" gesture="media" allowfullscreen)
+[Imgur](https://i.imgur.com/KixMiyX.png)(https://www.youtube.com/embed/hpGyZS12kmg)
